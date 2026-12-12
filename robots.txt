@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://maruthirm333-prog.github.io/sitemap.xml
